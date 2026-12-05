@@ -1,0 +1,20 @@
+{
+  "name": "pycytominer",
+  "package": "pycytominer",
+  "version": "1.0.0",
+  "title": "مكتبة pycytominer — مكتبة pycytominer للغة APL للغة APL",
+  "description": "مكتبة pycytominer للغة APL. كلمات عربية للغة APL تلف حزمة pycytominer.",
+  "entry": "pycytominer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pycytominer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pycytominer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pycytominer"
+}
